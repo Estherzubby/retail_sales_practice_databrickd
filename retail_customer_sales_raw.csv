@@ -1,0 +1,124 @@
+order_id,order_date,customer_id,customer_name,city,customer_segment,product,category,quantity,unit_price,payment_method,order_status
+ORD0001,2026-11-22,C003,Mariam Yusuf,Abuja,Regular,Notebook Pack,Stationery,4,4500.0,Cash,Returned
+ORD0002,2026-04-04,C004,Chika Nwosu,Enugu,Premium,Monitor,Electronics,5,165000.0,Transfer,Completed
+ORD0003,2026-08-08,C001,Ada Okafor,Lagos,Regular,Laptop Stand,Accessories,5,24000.0,Card,Pending
+ORD0004,2026-08-12,C004,Chika Nwosu,Enugu,Premium,Desk Lamp,Home,1,18500.0,USSD,Returned
+ORD0005,2026-09-12,C001,,Lagos,Regular,Laptop Stand,Accessories,5,24000.0,Card,Cancelled
+ORD0006,2026-03-05,C001,Ada Okafor,Lagos,Regular,Office Chair,Furniture,1,78000.0,Card,Returned
+ORD0007,2026-09-06,C003,Mariam Yusuf,Abuja,Regular,Laptop Stand,Accessories,4,24000.0,Transfer,Pending
+ORD0008,2026-05-01,C011,Ibrahim Sani,Kaduna,Regular,Wireless Mouse,Electronics,4,8500.0,Card,Pending
+ORD0009,2026-10-14,C004,Chika Nwosu,,Premium,USB Keyboard,Electronics,1,12000.0,USSD,Returned
+ORD0010,2026-10-02,C004,Chika Nwosu,Enugu,Premium,Laptop Stand,Accessories,2,24000.0,USSD,Cancelled
+ORD0011,2026-07-17,C006,Zainab Musa,Kano,Regular,Monitor,Electronics,5,165000.0,Cash,Returned
+ORD0012,2026-02-17,C007,Emeka Obi,Lagos,Premium,Water Bottle,Accessories,1,6500.0,Transfer,Returned
+ORD0013,2026-10-09,C001,Ada Okafor,Lagos,Regular,Monitor,Electronics,0,165000.0,Transfer,Cancelled
+ORD0014,2026-03-29,C009,Femi Akin,Osogbo,Regular,USB Keyboard,Electronics,2,12000.0,Cash,Cancelled
+ORD0015,2026-02-22,C006,Zainab Musa,Kano,Regular,Water Bottle,Accessories,2,6500.0,Transfer,Completed
+ORD0016,31/02/2026,C003,Mariam Yusuf,Abuja,Regular,Notebook Pack,Stationery,3,4500.0,Card,Pending
+ORD0017,2026-01-08,C007,Emeka Obi,Lagos,Premium,Office Chair,Furniture,5,78000.0,Cash,Returned
+ORD0018,2026-05-06,C009,Femi Akin,Osogbo,Regular,Notebook Pack,Stationery,2,4500.0,Transfer,Completed
+ORD0019,2026-01-30,C008,Bisi Adeyemi,Ibadan,Regular,Notebook Pack,Stationery,4,4500.0,Cash,Completed
+ORD0020,2026-08-03,C005,,Port Harcourt,Regular,Water Bottle,Accessories,1,6500.0,Transfer,Pending
+ORD0021,2026-11-27,C007,Emeka Obi,Lagos,Premium,USB Keyboard,Electronics,3,12000.0,Transfer,Pending
+ORD0022,2026-05-10,C012,Ngozi Umeh,Owerri,Premium,Monitor,Electronics,1,165000.0,Transfer,Returned
+ORD0023,2026-03-20,C001,Ada Okafor,Lagos,Regular,Desk Lamp,Home,3,18500.0, bank transfer ,Returned
+ORD0024,2026-03-13,C008,Bisi Adeyemi,Ibadan,Regular,Monitor,Electronics,3,165000.0,Cash,Pending
+ORD0025,2026-03-06,C012,Ngozi Umeh,Owerri,Premium,Wireless Mouse,Electronics,4,8500.0,Card,Cancelled
+ORD0026,2026-10-27,C010,Grace Eze,Benin City,Premium,Laptop Stand,Accessories,2,24000.0,USSD,Cancelled
+ORD0027,2026-03-10,C011,Ibrahim Sani,Kaduna,Regular,Notebook Pack,Stationery,-2,4500.0,Transfer,Completed
+ORD0028,2026-01-13,C007,Emeka Obi,Lagos,Premium,USB Keyboard,Electronics,2,12000.0,USSD,Pending
+ORD0029,2026-03-06,C002,Tunde Bello,Ibadan,Premium,USB Keyboard,Electronics,3,12000.0,Cash,Cancelled
+ORD0030,2026-11-15,C007,Emeka Obi,Lagos,Premium,Monitor,Electronics,2,165000.0,Transfer,Pending
+ORD0031,2026-10-09,C003,Mariam Yusuf,Abuja,Regular,Notebook Pack,electronics,2,4500.0,Card,Completed
+ORD0032,2026-02-02,C001,Ada Okafor,Lagos,Regular,Notebook Pack,Stationery,4,4500.0,USSD,Pending
+ORD0033,2026-11-06,C012,Ngozi Umeh,Owerri,Premium,Desk Lamp,Home,3,18500.0,Cash,Completed
+ORD0034,2026-06-08,C004,Chika Nwosu,Enugu,Premium,Notebook Pack,Stationery,2,4500.0,Cash,Returned
+ORD0035,2026-11-04,C010,Grace Eze,Benin City,Premium,USB Keyboard,Electronics,5,12000.0,Card,Cancelled
+ORD0036,2026-11-16,C009,Femi Akin,,Regular,Water Bottle,Accessories,3,6500.0,Transfer,Completed
+ORD0037,2026-07-01,C010,Grace Eze,Benin City,Premium,Laptop Stand,Accessories,2,24000.0,Card,Cancelled
+ORD0038,2026-02-08,C011,Ibrahim Sani,Kaduna,Regular,Notebook Pack,Stationery,1,4500.0,Card,Returned
+ORD0039,2026-08-30,C009,Femi Akin,Osogbo,Regular,Wireless Mouse,Electronics,4,8500.0,USSD,Returned
+ORD0040,2026-01-25,C002,Tunde Bello,Ibadan,Premium,Desk Lamp,Home,1,18500.0,CARD,Completed
+ORD0041,2026-07-27,C004,Chika Nwosu,Enugu,Premium,Water Bottle,Accessories,5,6500.0,USSD,Returned
+ORD0042,2026-06-17,C004,Chika Nwosu,Enugu,Premium,Notebook Pack,Stationery,4,4500.0,USSD,Pending
+ORD0043,2026-09-03,C011,Ibrahim Sani,Kaduna,Regular,USB Keyboard,Electronics,1,12000.0,Transfer,Returned
+ORD0044,2026-11-17,C006,,Kano,Regular,Desk Lamp,Home,4,18500.0,Cash,Pending
+ORD0045,2026-06-06,C008,Bisi Adeyemi,Ibadan,Regular,Monitor,Electronics,4,165000.0,USSD,Completed
+ORD0046,2026-06-09,C003,Mariam Yusuf,Abuja,Regular,Laptop Stand,Accessories,2,24000.0,USSD,Pending
+ORD0047,2026-09-25,C002,Tunde Bello,Ibadan,Premium,Office Chair,Furniture,1,78000.0,Cash,Returned
+ORD0048,2026-03-27,C012,Ngozi Umeh,Owerri,Premium,Monitor,Electronics,1,165000.0,USSD,Pending
+ORD0049,2026-11-25,C011,Ibrahim Sani,Kaduna,Regular,Laptop Stand,Accessories,3,24000.0,Transfer,Cancelled
+ORD0050,2026-09-21,C002,Tunde Bello,Ibadan,Premium,Wireless Mouse,Electronics,3,8500.0,Cash,Pending
+ORD0051,2026-11-03,C011,Ibrahim Sani,Kaduna,Regular,Desk Lamp,Home,2,18500.0,Cash,Returned
+ORD0052,2026-07-25,C003,Mariam Yusuf,Abuja,Regular,Notebook Pack,Stationery,4,4500.0,USSD,Returned
+ORD0053,not_available,C010,Grace Eze,Benin City,Premium,Water Bottle,Accessories,2,6500.0,Cash,Completed
+ORD0054,2026-06-29,C004,Chika Nwosu,Enugu,Premium,Desk Lamp,Home,1,18500.0,Cash,Completed
+ORD0055,2026-11-08,C002,Tunde Bello,Ibadan,Premium,Wireless Mouse,Electronics,4,8500.0,USSD,Returned
+ORD0056,2026-03-17,C004,Chika Nwosu,Enugu,Premium,Wireless Mouse,Electronics,5,8500.0,Card,Cancelled
+ORD0057,2026-01-02,C004,Chika Nwosu,Enugu,Premium,Monitor,Electronics,3,165000.0,Cash,Pending
+ORD0058,2026-01-26,C003,Mariam Yusuf,Abuja,Regular,Notebook Pack,Stationery,0,4500.0,Cash,Pending
+ORD0059,2026-05-06,C007,Emeka Obi,Lagos,Premium,Notebook Pack,Stationery,5,4500.0,Transfer,Returned
+ORD0060,2026-08-12,C001,Ada Okafor,Lagos,Regular,USB Keyboard,Electronics,1,12000.0,Transfer,Pending
+ORD0061,2026-11-07,C001,Ada Okafor,Lagos,Regular,Monitor,Electronics,5,165000.0,USSD,Returned
+ORD0062,2026-05-19,C011,Ibrahim Sani,Kaduna,Regular,Laptop Stand,Accessories,2,24000.0,Transfer,Cancelled
+ORD0063,2026-02-06,C005,David James,Port Harcourt,Regular,Water Bottle,Accessories,1,6500.0,Card,Pending
+ORD0064,2026-07-04,C009,Femi Akin,Osogbo,Regular,USB Keyboard,Electronics,2,-5000.0,Cash,Cancelled
+ORD0065,2026-10-27,C001,Ada Okafor,Lagos,Regular,Office Chair,Furniture,1,78000.0,USSD,Cancelled
+ORD0066,2026-01-17,C011,Ibrahim Sani,Kaduna,Regular,Notebook Pack,Stationery,2,4500.0,Card,Pending
+ORD0067,2026-04-12,C006,Zainab Musa,Kano,Regular,Water Bottle,Accessories,4,6500.0,Transfer,Returned
+ORD0068,2026-04-20,C002,Tunde Bello,Ibadan,Premium,Laptop Stand,Accessories,2,24000.0,Card,Cancelled
+ORD0069,2026-07-08,C010,Grace Eze,Benin City,Premium,Office Chair,Furniture,1,78000.0,USSD,complete
+ORD0070,2026-05-24,C003,Mariam Yusuf,Abuja,Regular,Monitor,Electronics,1,165000.0,Card,Pending
+ORD0071,2026-07-19,C011,Ibrahim Sani,Kaduna,Regular,USB Keyboard,Electronics,3,12000.0,Transfer,Returned
+ORD0072,2026-06-30,C012,Ngozi Umeh,Owerri,Premium,Laptop Stand,Accessories,1,24000.0,Transfer,Cancelled
+ORD0073,2026-03-24,C010,Grace Eze,Benin City,Premium,Wireless Mouse,Electronics,4,8500.0,Transfer,Returned
+ORD0074,18/09/2026,C004,Chika Nwosu,Enugu,Premium,Desk Lamp,Home,5,18500.0,Cash,Returned
+ORD0075,2026-05-03,C012,Ngozi Umeh,Owerri,Premium,Laptop Stand,Accessories,1,24000.0,USSD,Pending
+ORD0076,2026-03-09,C006,Zainab Musa,Kano,Regular,Laptop Stand,Accessories,5,24000.0,Card,Returned
+ORD0077,2026-02-24,C010,Grace Eze,Benin City,Premium,Wireless Mouse,Electronics,2,8500.0,Transfer,Cancelled
+ORD0078,2026-03-24,C009,,Osogbo,Regular,Water Bottle,Accessories,1,6500.0,Transfer,Returned
+ORD0079,2026-04-08,C010,Grace Eze,Benin City,Premium,Monitor,Electronics,4,165000.0,Transfer,Cancelled
+ORD0080,2026-04-24,C003,Mariam Yusuf,Abuja,Regular,Notebook Pack,Stationery,4,4500.0,USSD,Returned
+ORD0081,2026-08-23,C005,David James,Port Harcourt,Regular,Wireless Mouse,Electronics,5,8500.0,Transfer,Completed
+ORD0082,2026-03-13,C006,Zainab Musa,Kano,Regular,Monitor,Electronics,3,165000.0,Transfer,Pending
+ORD0083,2026-01-17,C007,Emeka Obi,lagos,Premium,Office Chair,Furniture,4,78000.0,Card,Cancelled
+ORD0084,2026-09-06,C010,Grace Eze,Benin City,Premium,Monitor,Electronics,2,165000.0,Transfer,Returned
+ORD0085,2026-07-09,C011,Ibrahim Sani,Kaduna,Regular,Wireless Mouse,Electronics,1,8500.0,Transfer,Returned
+ORD0086,2026-07-19,C006,Zainab Musa,Kano,Regular,Monitor,Electronics,3,165000.0,USSD,Completed
+ORD0087,2026-05-09,C005,David James,Port Harcourt,Regular,USB Keyboard,Electronics,3,12000.0,USSD,Completed
+ORD0088,2026-06-07,C004,Chika Nwosu,Enugu,Premium,Laptop Stand,Accessories,1,24000.0,Transfer,Pending
+ORD0089,2026-11-12,C003,Mariam Yusuf,Abuja,Regular,Water Bottle,Accessories,1,,Cash,Pending
+ORD0090,2026-09-12,C009,Femi Akin,Osogbo,Regular,Desk Lamp,Home,2,18500.0,USSD,Pending
+ORD0091,2026-07-08,C001,Ada Okafor,Lagos,Regular,Laptop Stand,Accessories,5,24000.0,Card,Pending
+ORD0092,2026-05-15,C003,Mariam Yusuf,,Regular,Water Bottle,Accessories,1,6500.0,USSD,Completed
+ORD0093,2026-11-01,C002,Tunde Bello,Ibadan,Premium,Wireless Mouse,Electronics,2,8500.0,USSD,Returned
+ORD0094,2026-11-22,C009,Femi Akin,Osogbo,Regular,Laptop Stand,Accessories,4,24000.0,Card,Cancelled
+ORD0095,2026-08-16,C003,Mariam Yusuf,Abuja,Regular,Laptop Stand,Accessories,4,24000.0,USSD,Pending
+ORD0096,2026-11-26,C008,Bisi Adeyemi,Ibadan,Regular,Desk Lamp,Home,1,18500.0,USSD,Pending
+ORD0097,2026-09-08,C010,Grace Eze,Benin City,Premium,USB Keyboard,Electronics,3,12000.0,Transfer,Pending
+ORD0098,2026-06-18,C001,Ada Okafor,Lagos,Regular,Water Bottle,Accessories,3,6500.0,Cash,Pending
+ORD0099,2026-04-14,C001,Ada Okafor,Lagos,Regular,Monitor,Electronics,2,165000.0,Transfer,Completed
+ORD0100,2026-04-24,C010,Grace Eze,Benin City,Premium,Office Chair,Furniture,2,78000.0,Card,Pending
+ORD0101,2026-03-04,C009,Femi Akin,Osogbo,Regular,USB Keyboard,Electronics,4,12000.0,Card,Pending
+ORD0102,2026-01-10,C012,Ngozi Umeh,Owerri,Premium,Desk Lamp,Home,5,18500.0,Card,in progress
+ORD0103,2026-04-15,C004,Chika Nwosu,Enugu,Premium,USB Keyboard,Electronics,2,12000.0,USSD,Completed
+ORD0104,2026-07-03,C007,Emeka Obi,Lagos,Premium,Water Bottle,Accessories,3,6500.0,USSD,Completed
+ORD0105,2026-07-26,C010,Grace Eze,Benin City,Premium,Monitor,Electronics,1,165000.0,USSD,Pending
+ORD0106,2026-08-30,C001,Ada Okafor,Lagos,Regular,USB Keyboard,Electronics,3,12000.0,Cash,Pending
+ORD0107,2026-09-09,C005,David James,Port Harcourt,Regular,Laptop Stand,Accessories,3,24000.0,Cash,Returned
+ORD0108,2026-05-28,C005,David James,Port Harcourt,Regular,Wireless Mouse,Electronics,1,8500.0,Card,Returned
+ORD0109,2026-06-09,C006,Zainab Musa,Kano,Regular,Office Chair,Furniture,2,78000.0,Cash,Returned
+ORD0110,2026-04-29,C002,Tunde Bello,Ibadan,Premium,Water Bottle,Accessories,4,6500.0,Card,Cancelled
+ORD0111,2026-02-24,C012,Ngozi Umeh,Owerri,Premium,Notebook Pack,Stationery,5,4500.0,USSD,Pending
+ORD0112,2026-01-24,C009,Femi Akin,Osogbo,Regular,Laptop Stand,Accessories,2,24000.0,USSD,Cancelled
+ORD0113,2026-04-06,C010,Grace Eze,Benin City,Premium,Laptop Stand,Accessories,4,24000.0,Card,Returned
+ORD0114,2026-01-17,C009,Femi Akin,Osogbo,Regular,Desk Lamp,Home,2,18500.0,Transfer,Pending
+ORD0115,2026-04-29,C003,Mariam Yusuf,Abuja,Regular,Laptop Stand,Accessories,1,24000.0,USSD,Pending
+ORD0116,2026-07-12,C012,Ngozi Umeh,Owerri,Premium,Laptop Stand,Accessories,5,24000.0,Transfer,Cancelled
+ORD0117,2026-09-03,C012,Ngozi Umeh,Owerri,Premium,Office Chair,Furniture,3,78000.0,Transfer,Cancelled
+ORD0118,2026-02-10,C006,Zainab Musa,Kano,Regular,Office Chair,Furniture,3,78000.0,Card,Pending
+ORD0119,2026-10-14,C012,Ngozi Umeh,Owerri,Premium,Water Bottle,Accessories,3,6500.0,USSD,Pending
+ORD0120,2026-11-17,C012,Ngozi Umeh,Owerri,Premium,Notebook Pack,Stationery,1,4500.0,Cash,Cancelled
+ORD0006,2026-03-05,C001,Ada Okafor,Lagos,Regular,Office Chair,Furniture,1,78000.0,Card,Returned
+ORD0029,2026-03-06,C002,Tunde Bello,Ibadan,Premium,USB Keyboard,Electronics,3,12000.0,Cash,Cancelled
+ORD0065,2026-10-27,C001,Ada Okafor,Lagos,Regular,Office Chair,Furniture,1,78000.0,USSD,Cancelled
